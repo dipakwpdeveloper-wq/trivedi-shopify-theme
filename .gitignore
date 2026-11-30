@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+*.zip
+.env
+.env.*
+config/settings_data.json.bak
